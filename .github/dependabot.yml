@@ -30,3 +30,7 @@ updates:
       # pins the runtime in consumer apps, so bump these by hand together with Spring Boot.
       - dependency-name: "com.google.protobuf:protobuf-java"
       - dependency-name: "com.google.protobuf:protoc"
+      # Maven Central lists a stray 2023 branch build (230521-nf-execution) as
+      # graphql-java's latest release; its version sorts above everything else.
+      - dependency-name: "com.graphql-java:graphql-java"
+        versions: ["230521-nf-execution"]
